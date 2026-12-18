@@ -2,6 +2,7 @@
 
 This repository hosts the GitHub Pages site for **MemGUI-Agent: An End-to-End
 Long-Horizon Mobile GUI Agent with Proactive Context Management**.
+The paper was accepted at **ICLR 2027** on December 18, 2026.
 
 ## Local Preview
 
